@@ -14,9 +14,11 @@
 ---
 ## ![sue445](img/sue445.png) 自己紹介
 * [@sue445](https://x.com/sue445)
-* ピクシブ株式会社
+* 2018年〜 ピクシブ株式会社(9年目)
+* Infrastructure Unit
 * クラウドネイティブ分野のシニアテックリード
   * AWS, Google Cloud, Kubernetes
+* クラウド以外もだいたいやってる
 
 ---
 ## 2015/08/22 [プリキュアハッカソン 3](https://cure-hack.connpass.com/event/17280/)
