@@ -1,10 +1,15 @@
 # Yet Another Pretty Cure - All about of rubicure
 
-2026/11/20 [YAPC::Tokyo 2026 非公式予習会](https://smartbank.connpass.com/event/411450/) #yapcjapan_yoshu
-
 [@sue445](https://x.com/sue445)
 
-https://sue445.github.io/slide-20261120-yapcjapan-yoshu/
+2026/12/17 [ピクシブ技術祭](https://sites.google.com/pixiv.co.jp/pixiv-tech-festival/)
+
+<small>
+
+* このスライド: https://sue445.github.io/slide-20261217-pixiv-tech-festival/
+* 初出: https://sue445.github.io/slide-20261120-yapcjapan-yoshu/
+
+</small>
 
 ---
 ## ![sue445](img/sue445.png) 自己紹介
@@ -12,7 +17,6 @@ https://sue445.github.io/slide-20261120-yapcjapan-yoshu/
 * ピクシブ株式会社
 * クラウドネイティブ分野のシニアテックリード
   * AWS, Google Cloud, Kubernetes
-* 今年YAPC初参加
 
 ---
 ## 2015/08/22 [プリキュアハッカソン 3](https://cure-hack.connpass.com/event/17280/)
@@ -87,7 +91,7 @@ $ git tag | wc -l
 
 ---
 ## プリキュアがオンエア中か取得
-<iframe class="playground" src="https://rubicure-playground-lczknh2o4a-an.a.run.app/play?readonly=false&editor_height=8em&font_size=24&input=Precure.meitantei.on_air%3F(%222026-11-20%22)" />
+<iframe class="playground" src="https://rubicure-playground-lczknh2o4a-an.a.run.app/play?readonly=false&editor_height=8em&font_size=24&input=Precure.meitantei.on_air%3F(%222026-12-17%22)" />
 
 ---
 ## プリキュアのシリーズに所属してるメンバーを取得
