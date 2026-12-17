@@ -7,7 +7,7 @@
 <small>
 
 * このスライド: https://sue445.github.io/slide-20261217-pixiv-tech-festival/
-* 初出: https://sue445.github.io/slide-20261120-yapcjapan-yoshu/
+* 初出: [YAPC::Tokyo 2026 非公式予習会](https://smartbank.connpass.com/event/411450/)
 
 </small>
 
